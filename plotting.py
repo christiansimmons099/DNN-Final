@@ -194,7 +194,7 @@ def plot_metric_comparison(results):
             color=MODEL_COLORS.get(r["model"]),
         )
         ax.bar_label(
-            bars, labels=[f"{v:.2f}" for v in vals], padding=2, fontsize=11
+            bars, labels=[f"{v:.2f}" for v in vals], padding=2, fontsize=11 if n_models <= 4 else 8
         )
 
     ax.axhline(
@@ -214,7 +214,7 @@ def plot_metric_comparison(results):
     )
     ax.grid(True, axis="y", linestyle=":", alpha=0.6)
     ax.set_axisbelow(True)
-    ax.legend(title="Model")
+    ax.legend(title="Model", loc="upper left", bbox_to_anchor=(1.01, 1))  # outside, so it never covers bars
     plt.tight_layout()
     plt.show()
 
