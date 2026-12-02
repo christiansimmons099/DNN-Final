@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1,train_time_min,test_time_min
+CNN-Transformer,89.39,89.52699421160753,89.39,89.4029101302964,37.61360111850001,0.3165521464166583
