@@ -3,3 +3,5 @@ __pycache__/
 .ipynb_checkpoints/
 checkpoints/vit.pt
 checkpoints/cnn_transformer.pt
+~$*
+.DS_Store
